@@ -31,13 +31,7 @@
                         <li class="nav-item"><a class="nav-link" href="#experience">Expérience</a></li>
                         <li class="nav-item"><a class="nav-link" href="#promise">Notre Promesse</a></li>
                         <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                      
-                            </a>
-                            <ul class="dropdown-menu" aria-labelledby="langDropdown">
-                                <li><a class="dropdown-item" href="#">Français</a></li>
-                                <li><a class="dropdown-item" href="#">English</a></li>
-                            </ul>
-                        </li>
+
                     </ul>
                 </div>
             </div>
@@ -46,9 +40,10 @@
 
     <!-- Hero Section -->
     <section id="hero" class="hero-section min-vh-100 d-flex align-items-center justify-content-center text-center py-5">
-        <div class="container-fluid">
+        <!-- Changed container-fluid to ensure full width with proper padding on mobile -->
+        <div class="w-100">
             <div class="row justify-content-center">
-                <div class="col-lg-10">
+                <div class="col-12 col-lg-10 px-3 px-md-4">
                     <h1 class="hero-title mb-4" data-aos="fade-up">Chez Maison Thula, le bien-être mental n'est pas une pause... C'est un retour à ton essence par la nature et par le souffle.</h1>
                     <p class="hero-subtitle mb-5" data-aos="fade-up" data-aos-delay="200">
                         <em style="color:white;">Maison Thula, Spa Mental — Là où le souffle soigne. Là où tu redeviens toi.</em>
@@ -61,16 +56,17 @@
 
     <!-- Sand Bath Section -->
     <section class="service-section bg-light py-5">
-        <div class="container-fluid">
-            <div class="row align-items-center g-5">
-                <div class="col-lg-6">
+        <!-- Optimized columns for better mobile and desktop responsiveness -->
+        <div class="w-100">
+            <div class="row align-items-center g-4 g-lg-5 mx-0">
+                <div class="col-12 col-lg-6 px-3 px-md-4">
                     <div class="service-image-wrapper"><head></head>
                     </div>
                 </div>
-                <div class="col-lg-6">
+                <div style="justify-content: center;" class="col-12 col-lg-6 px-3 px-md-4">
                     <div class="service-content">
-                        <div class="service-icon">
-                            <img class="clipimg" src="/sand.jpg" width="200" alt="" />
+                        <div class="service-icon" style="overflow: hidden; border-radius: 20px;">
+                            <img style="border-radius: 20px; " src="/Image sand.png" width="850" alt="" />
                         </div>
                         <h2 class="service-title mb-2">Le bain de sable</h2>
                         <p class="service-subtitle text-success mb-4">pour ancrer l'esprit</p>
@@ -85,14 +81,15 @@
 
     <!-- Silence Pavilions Section -->
     <section class="service-section py-5">
-        <div class="container-fluid">
-            <div class="row align-items-center g-5 flex-row-reverse">
-                <div class="col-lg-6">
+        <!-- Fixed container structure for consistent responsiveness -->
+        <div class="w-100">
+            <div class="row align-items-center g-4 g-lg-5 flex-row-reverse mx-0">
+                <div class="col-12 col-lg-6 px-3 px-md-4">
                     <div class="service-image-wrapper">
                         <img src="/IMG-20251116-WA0004.jpg" alt="Les paillotes de silence" class="img-fluid rounded service-image">
                     </div>
                 </div>
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6 px-3 px-md-4">
                     <div class="service-content">
                         <div class="service-icon">
 
@@ -105,12 +102,13 @@
                     </div>
                 </div>
             </div>
-        <div>
+        </div>
     </section>
 
     <!-- The Experience Section -->
     <section id="experience" class="experience-section py-5">
-        <div class="container-fluid">
+        <!-- Improved padding and container structure -->
+        <div class="w-100 px-3 px-md-4">
             <div class="text-center mb-5">
                 <span class="badge bg-success mb-3">L'expérience Thula</span>
                 <h2 class="section-title mb-4">Un voyage vers soi</h2>
@@ -119,17 +117,16 @@
                 </p>
             </div>
 
-            <div class="row g-4 mt-5">
-                <div class="col-md-6 col-lg-3">
+            <div style="justify-content: center;" class="row g-3 g-md-4 mt-5">
+                <div class="col-12 col-md-6 col-lg-3">
                     <div class="experience-card" data-aos="fade-up">
                         <div class="card-image-placeholder">
                             <img src="/pexels-ketut-subiyanto-4908993.jpg" alt="Parcours sensoriel" class="img-fluid">
                         </div>
                         <h3 class="mt-3">Les parcours sensoriels</h3>
-                         <p class="section-description">
-                    Les parcours sensoriels sont des expériences immersives qui stimulent les cinq sens. Ils peuvent inclure des éléments visuels, sonores, tactiles, olfactifs et gustatifs pour créer une ambiance unique et engageante. 
-                </p>
-                        
+                        <p class="section-description">
+                            Les parcours sensoriels sont des expériences immersives qui stimulent les cinq sens. Ils peuvent inclure des éléments visuels, sonores, tactiles, olfactifs et gustatifs pour créer une ambiance unique et engageante. 
+                        </p>
                     </div>
                 </div>
             </div>
@@ -138,14 +135,15 @@
 
     <!-- The Promise Section -->
     <section id="promise" class="promise-section py-5">
-        <div class="container-fluid">
+        <!-- Consistent full-width container with proper padding -->
+        <div class="w-100 px-3 px-md-4">
             <div class="text-center mb-5">
                 <span class="badge bg-success mb-3">La promesse</span>
                 <h2 class="section-title mb-4">Notre promesse : Repartir</h2>
             </div>
 
-            <div class="row g-4 justify-content-center">
-                <div class="col-lg-10">
+            <div class="row g-3 justify-content-center">
+                <div class="col-12 col-lg-10">
                     <div class="promise-card">
                         <h3 class="promise-item">Plus léger.ère mentalement</h3>
                     </div>
@@ -174,18 +172,19 @@
 
     <!-- Spirit Section -->
     <section class="spirit-section py-5">
-        <div class="container-fluid">
+        <!-- Added proper padding wrapper for mobile responsiveness -->
+        <div class="w-100 px-3 px-md-4">
             <div class="text-center mb-5">
                 <span class="badge bg-success mb-3">L'esprit du lieu</span>
                 <h2 class="section-title mb-4">Là où le souffle soigne</h2>
             </div>
 
-            <div class="row g-4 mb-5">
-                <div class="col-lg-10 mx-auto">
-                    <p class="spirit-text mb-4"> Maison Thula, c’est un voyage intérieur : Respirer, Ressentir, Renaître. 
-                                        <p class="spirit-text fst-italic mt-3">
-Un rituel de renaissance spirituelle, porté par la nature, qui devient le miroir de ton âme.</p>
-
+            <div class="row g-3 mb-5">
+                <div class="col-12 col-lg-10 mx-auto">
+                    <p class="spirit-text mb-4"> Maison Thula, c'est un voyage intérieur : Respirer, Ressentir, Renaître. 
+                        <p class="spirit-text fst-italic mt-3">
+                            Un rituel de renaissance spirituelle, porté par la nature, qui devient le miroir de ton âme.
+                        </p>
                     </p>
 
                     <div class="spirit-card mb-4">
@@ -204,7 +203,6 @@ Un rituel de renaissance spirituelle, porté par la nature, qui devient le miroi
                         Maison Thula est un sanctuaire de paix intérieure, un lieu où l'esprit se repose, où l'âme respire et se reconnecte à la nature.
                     </p>
 
-
                     <a href="#contact" class="btn btn-success mt-4">La promesse</a>
                 </div>
             </div>
@@ -213,19 +211,20 @@ Un rituel de renaissance spirituelle, porté par la nature, qui devient le miroi
 
     <!-- Rooms Section -->
     <section class="rooms-section py-5">
-        <div class="container-fluid">
+        <!-- Optimized columns and padding for mobile-first responsive design -->
+        <div class="w-100 px-3 px-md-4">
             <div class="text-center mb-5">
                 <span class="badge bg-success mb-3">Nos espaces</span>
                 <h2 class="section-title mb-4">Chaque espace est une invitation à la reconnexion à soi.</h2>
             </div>
 
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-6">
+            <div class="row g-3 g-md-4">
+                <div class="col-12 col-md-6">
                     <div class="room-card" data-aos="fade-up">
                         <img src="/pexels-pnw-prod-8981313.jpg" alt="La salle de ressourcement" class="img-fluid rounded">
                         <div class="room-content mt-4">
                             <div class="room-icon">
-                              <img class="clipimg" src="/" width="200" alt="" />
+                                <img class="clipimg" src="/" width="200" alt="" />
                             </div>
                             <h3 class="room-title">La salle de ressourcement</h3>
                             <p class="room-subtitle text-success">pour simplement... respirer</p>
@@ -239,7 +238,7 @@ Un rituel de renaissance spirituelle, porté par la nature, qui devient le miroi
                     </div>
                 </div>
 
-                <div class="col-md-6 col-lg-6">
+                <div class="col-12 col-md-6">
                     <div class="room-card" data-aos="fade-up" data-aos-delay="200">
                         <div class="room-content">
                             <div class="room-icon">
@@ -255,9 +254,9 @@ Un rituel de renaissance spirituelle, porté par la nature, qui devient le miroi
                 </div>
             </div>
 
-            <div class="row g-4 mt-4">
-                <div class="col-md-6 col-lg-4">
-                    <div class="room-card" data-aos="fade-up" data-aos-delay="400">
+            <div style="justify-content: center;" class="row g-3 g-md-4 mt-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div style="align-items: center;text-align: center;" class="room-card" data-aos="fade-up" data-aos-delay="400">
                         <h3 class="room-title">Inspiration Ubuntu</h3>
                         <p class="room-subtitle text-success mb-3">La philosophie de l'humanité</p>
                         <p class="room-description">
@@ -274,10 +273,11 @@ Un rituel de renaissance spirituelle, porté par la nature, qui devient le miroi
 
     <!-- Contact Section -->
     <section id="contact" class="contact-section py-5">
-        <div class="container-fluid">
-            <div class="row g-5">
-                <div class="col-lg-6">
-                    <h2 class="=-title mb-4">Votre Paix holistique commence ici 👇</h2>
+        <!-- Added full-width wrapper with responsive padding -->
+        <div class="w-100 px-3 px-md-4">
+            <div class="row g-4 g-lg-5">
+                <div class="col-12 col-lg-6">
+                    <h2 class="contact-title mb-4">Votre Paix holistique commence ici 👇</h2>
                     <form class="contact-form" id="contactForm">
                         <div class="mb-3">
                             <label for="name" class="form-label">Votre nom</label>
@@ -295,7 +295,7 @@ Un rituel de renaissance spirituelle, porté par la nature, qui devient le miroi
                     </form>
                 </div>
 
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                     <div class="contact-info">
                         <div class="info-card mb-4">
                             <i class="fas fa-phone text-success"></i>
@@ -313,7 +313,7 @@ Un rituel de renaissance spirituelle, porté par la nature, qui devient le miroi
                             </p>
                         </div>
 
-                        <a href="https://wa.me/message" class="btn btn-outline-success w-100 mb-4">
+                        <a href="https://wa.me/+22507780079" class="btn btn-outline-success w-100 mb-4">
                             <i class="fab fa-whatsapp"></i> Contactez-nous sur WhatsApp
                         </a>
 
@@ -328,15 +328,16 @@ Un rituel de renaissance spirituelle, porté par la nature, qui devient le miroi
         </div>
     </section>
 
-
     <!-- Footer -->
     <footer class="footer py-4">
-        <div class="container-fluid">
+        <div class="w-100 px-3 px-md-4">
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <p class="mb-0">&copy; 2025 Maison Thula - Spa Mental. Tous droits réservés.</p>
                 </div>
-                design by <a href="adtechprofessional@gmail.com">adtech</a>
+                <div class="col-md-6 text-md-end">
+                    <span style="color:blue; font-weight: bold; font-style: italic;">design by <a href="adtechprofessional@gmail.com">adtech</a></span>
+                </div>
             </div>
         </div>
     </footer>
